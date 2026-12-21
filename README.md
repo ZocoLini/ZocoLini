@@ -25,6 +25,7 @@ My own projects:
 
 <!-- open-source -->
 * **[aria](https://github.com/arialang/aria)** · [10 merged PRs](https://github.com/arialang/aria/pulls?q=is%3Apr+is%3Amerged+author%3AZocoLini)
+* **[desktop](https://github.com/looting-glass/desktop)** · [1 merged PRs](https://github.com/looting-glass/desktop/pulls?q=is%3Apr+is%3Amerged+author%3AZocoLini)
 <!-- /open-source -->
 
 ![GitHub metrics](metrics.svg)
